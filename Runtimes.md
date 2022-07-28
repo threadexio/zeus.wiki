@@ -66,3 +66,7 @@ To test your work:
 or
 2. Point `zeus` to the target directory with: `zeus --rtdir target/debug ...` or `zeus --rtdir target/release ...`
 3. You can now test if your runtime works correctly by trying out all the functionality of `zeus`, syncing, removing, upgrading, etc. Just remember to add `--rt "<container software>"` on every `zeus` command.
+
+### My runtime needs extra files to work
+
+This is fine, just make sure to install them inside `zeus`'s data directory (`/usr/share/zeus`) or somewhere else. If you install them inside the data directory, you code will be able to access them with `./some-necessary-file.txt`, if you choose install them somewhere else, you will have to use an absolute path to access them.
