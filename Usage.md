@@ -20,8 +20,6 @@ $ zeus -S <package1> <package2>...
 ...
 ```
 
-> NOTE: This will only clone and build the packages, not install them.
-
 ---
 
 ## Upgrading
@@ -43,8 +41,6 @@ $ zeus sync -u
 ...
 ```
 
-> NOTE: The above operations do not upgrade the packages on the system.
-
 ---
 
 ## Removing a package
@@ -55,8 +51,6 @@ $ zeus -R <package1> <package2>...
 # pacman -Rncs /var/cache/aur/<package1>/<package2>.pkg.tar.zst
 ...
 ```
-
-> NOTE: This will only remove the package from the build cache, not the actual system.
 
 ---
 
