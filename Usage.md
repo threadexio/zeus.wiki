@@ -1,8 +1,6 @@
-# Usage
-
 All operations bellow do _**NOT**_ touch the system's packages, they just act on the package's build folder inside the build cache. The ability to automatically install/remove/upgrade packages has not been implemented, but may be if there is enough demand.
 
-## Building the builder
+# Building the builder
 
 Before you do anything with `zeus`, you will have to create the builder, with:
 ```bash
@@ -11,7 +9,7 @@ $ zeus -B
 
 It is recommended to re-run this command only after system upgrades. Because otherwise there might be missing versions of packages on the system. This can happen since the builder is running a completely different system with it's own packages and an AUR package might need `libfoo v2.3` which is available in the builder but the host has `libfoo v1.1` installed. So it is vital to keep these 2 systems up-to-date with each other.
 
-## Installing a package
+# Installing a package
 
 ```bash
 $ zeus -S <package1> <package2>...
@@ -22,9 +20,9 @@ $ zeus -S <package1> <package2>...
 
 ---
 
-## Upgrading
+# Upgrading
 
-### Specific packages
+## Specific packages
 
 ```bash
 $ zeus sync -u <package1> <package2>...
@@ -33,7 +31,7 @@ $ zeus sync -u <package1> <package2>...
 ...
 ```
 
-### All packages
+## All packages
 
 ```bash
 $ zeus sync -u
@@ -43,7 +41,7 @@ $ zeus sync -u
 
 ---
 
-## Removing a package
+# Removing a package
 
 ```bash
 $ zeus -R <package1> <package2>...
@@ -54,7 +52,7 @@ $ zeus -R <package1> <package2>...
 
 ---
 
-## Querying the AUR
+# Querying the AUR
 
 Getting all packages that match some keywords:
 ```bash
