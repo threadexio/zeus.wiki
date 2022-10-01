@@ -11,4 +11,4 @@ With the introduction of runtimes, loadable code that runs in the package manage
 
 **TL;DR**
 
-Don't use runtimes provided by anyone. Make sure the source is trusted and/or audit the code. `zeus` cannot help you if you use it's features unsafely. Stay safe fellow archers.
+Don't use runtimes provided by anyone. Make sure the source is trusted and/or audit the code. `zeus` cannot help you if you use it's features wrong. Stay safe fellow archers.
